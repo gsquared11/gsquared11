@@ -8,8 +8,8 @@
 </p>
 
 <p align="center">
-  <strong>I’m Graham, a CS student at CWRU.</strong><br>
-  I build iOS apps with SwiftUI and full-stack web apps with React and Express.<br>
+  <strong>I’m Graham, a CS student at CWRU :D</strong><br>
+  I build iOS apps with SwiftUI and full-stack web apps with TypeScript.<br>
   I’m also interested in DevOps, especially CI/CD and infrastructure as code.
 </p>
 
