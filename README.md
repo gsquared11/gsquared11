@@ -1,8 +1,8 @@
 <p align="center">
   <a href="https://gsquared.dev/">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.png">
-      <img alt="Hi, I'm gsquared." src="assets/hero-light.png" width="100%">
+      <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+      <img alt="Hi, I'm gsquared." src="assets/hero-light.svg" width="100%">
     </picture>
   </a>
 </p>
@@ -15,20 +15,20 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.png">
-    <img alt="Languages I use: Swift, TypeScript, Python, Java, JavaScript and SQL." src="assets/languages-light.png" width="386">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg">
+    <img alt="Languages I use: Swift, TypeScript, Python, Java, JavaScript and SQL." src="assets/languages-light.svg" width="420">
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/tools-dark.png">
-    <img alt="Tools I use: Xcode, Figma, Docker, GitHub Actions, Terraform and Cloudflare." src="assets/tools-light.png" width="386">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/tools-dark.svg">
+    <img alt="Tools I use: Xcode, Figma, Docker, GitHub Actions, Terraform and Cloudflare." src="assets/tools-light.svg" width="420">
   </picture>
 </p>
 
 <p align="center">
   <a href="https://gsquared.dev/projects/">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/projects-button-dark.png">
-      <img alt="See my projects" src="assets/projects-button-light.png" width="380">
+      <source media="(prefers-color-scheme: dark)" srcset="assets/projects-button-dark.svg">
+      <img alt="See my projects" src="assets/projects-button-light.svg" width="300">
     </picture>
   </a><br>
   <a href="https://gsquared.dev/">gsquared.dev</a> &nbsp; / &nbsp; <a href="https://linkedin.com/in/ggirone">LinkedIn</a>
